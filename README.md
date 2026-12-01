@@ -132,15 +132,11 @@
   <img src="https://skillicons.dev/icons?i=java,spring&theme=light" alt="Java, Spring" />
 </picture>
 
-</div>
-
----
-
-<br /><br />
-
 **Problem Solving**
 
 <a href="https://solved.ac/profile/hj0543"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=hj0543" alt="solved.ac 프로필" /></a>
+
+</div>
 
 ---
 
