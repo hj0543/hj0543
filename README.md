@@ -13,6 +13,11 @@
   <a href="mailto:hj0543@gmail.com"><img src="https://img.shields.io/badge/Gmail-hj0543-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
   <br />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%9E%90%EC%9C%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%B0%EC%88%98%EC%83%81_1%EB%93%B1-244B3A?style=flat-square" alt="자율 프로젝트 우수상 1등" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_%ED%8A%B9%ED%99%94_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%B0%EC%88%98%EC%83%81_2%EB%93%B1-244B3A?style=flat-square" alt="특화 프로젝트 우수상 2등" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_1%ED%95%99%EA%B8%B0-%EC%84%B1%EC%A0%81%EC%9A%B0%EC%88%98%EC%83%81_1%EC%9C%84-244B3A?style=flat-square" alt="1학기 성적우수상 1위" />
+
+  <br />
   <img src="https://img.shields.io/badge/Coding_Journey-Since_2026.01.18-7A9A6E?style=flat-square&logo=github&logoColor=white" alt="Coding Journey since 2026.01.18" />
 </div>
 
@@ -25,14 +30,16 @@
     <td width="50%" valign="top">
       <a href="https://hj0543.github.io/projects/geomate/"><img src="./assets/projects/geomate.jpg" width="100%" alt="GEOMATE 태블릿 화면" /></a>
       <h3><a href="https://hj0543.github.io/projects/geomate/">GEOMATE</a> 🏆</h3>
-      <sub><b>2026.10 – 11 · 팀장·PM / FE · AI · 6인</b></sub>
+      <sub><b>2026.10 – 11 · 팀장·PM / FE · AI · 6인</b></sub><br />
+      <sub>🏆 SSAFY 자율 프로젝트 우수상 1등</sub>
       <p>도형을 직접 돌리고, 접고, 자르며 이해하도록 돕는 태블릿 기하 학습 서비스</p>
       <img src="https://skillicons.dev/icons?i=react,ts,threejs,py,fastapi&theme=light" height="28" alt="React, TypeScript, Three.js, Python, FastAPI" />
     </td>
     <td width="50%" valign="top">
       <a href="https://hj0543.github.io/projects/dodam/"><img src="./assets/projects/dodam.jpg" width="100%" alt="도담 앱 화면" /></a>
       <h3><a href="https://hj0543.github.io/projects/dodam/">도담</a> 🏆</h3>
-      <sub><b>2026.08 – 09 · 팀장·PM / 백엔드 · 5인</b></sub>
+      <sub><b>2026.08 – 09 · 팀장·PM / 백엔드 · 5인</b></sub><br />
+      <sub>🏆 SSAFY 특화 프로젝트 우수상 2등</sub>
       <p>금융 목표 달성에 필요한 행동을 비교하고 실행하도록 돕는 개인 금융 코치</p>
       <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis&theme=light" height="28" alt="Java, Spring, MySQL, Redis" />
     </td>
@@ -78,7 +85,7 @@
 #### **[2026.01 – ing] SSAFY 15기**
 > 개발자로서의 첫 걸음 · 사용자 흐름·서비스 정책 설계, 기능 우선순위와 개발 일정 조율
 * 🏆 1학기 성적우수상(1위)
-* 🏆 자율 프로젝트 우수상(1등) - GEOMATE 팀장·PM, FE·AI, 최종발표(지역예선, 지역본선, 전국결선)
+* 🏆 자율 프로젝트 우수상(1등) - GEOMATE 팀장·PM, FE·AI, 최종 발표(지역예선, 지역본선, 전국결선)
 * 🏆 특화 프로젝트 우수상(2등) - 도담 팀장·PM, 백엔드, 최종 발표(지역예선, 지역본선)
 * 🎖️ Best Member(우수 교육생) 3회
 * 👥 리더를 맡은 프로젝트 3개 - 팀장: 도담·GEOMATE, 프론트엔드 리더: Ait
@@ -114,20 +121,16 @@
 **Familiar with**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Creact%2Cvue%2Cdjango%2Cmysql%2Chtml%2Ccss%2Cbootstrap%2Cgit&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vue,django,mysql,html,css,bootstrap,git&theme=light" alt="Python, JavaScript, TypeScript, React, Vue, Django, MySQL, HTML, CSS, Bootstrap, Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Creact%2Cvue%2Cthreejs%2Cdjango%2Cfastapi%2Cmysql%2Chtml%2Ccss%2Cbootstrap%2Cgit&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vue,threejs,django,fastapi,mysql,html,css,bootstrap,git&theme=light" alt="Python, JavaScript, TypeScript, React, Vue, Three.js, Django, FastAPI, MySQL, HTML, CSS, Bootstrap, Git" />
 </picture>
 
 **Now studying**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cfastapi%2Cthreejs&theme=dark">
-  <img src="https://skillicons.dev/icons?i=java,spring,fastapi,threejs&theme=light" alt="Java, Spring, FastAPI, Three.js" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring&theme=dark">
+  <img src="https://skillicons.dev/icons?i=java,spring&theme=light" alt="Java, Spring" />
 </picture>
-
-<br /><br />
-
-
 
 </div>
 
