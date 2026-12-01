@@ -31,9 +31,9 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://hj0543.github.io/projects/geomate/"><img src="./assets/projects/geomate.jpg" width="100%" alt="GEOMATE 태블릿 화면" /></a>
-      <h3><a href="https://hj0543.github.io/projects/geomate/">GEOMATE</a></h3>
-      <sub><b>2026.10 – 2026.11 · 팀장·PM / FE · AI · 6인</b></sub>
-      <p>도형을 이해하기 어려운 학생을 위한 기하 학습 서비스</p>
+      <h3><a href="https://hj0543.github.io/projects/geomate/">GEOMATE</a> 🏆</h3>
+      <sub><b>2026.10 – 11 · 팀장·PM / FE · AI · 6인</b></sub>
+      <p>도형을 직접 돌리고, 접고, 자르며 이해하도록 돕는 태블릿 기하 학습 서비스</p>
       <img src="https://skillicons.dev/icons?i=react,ts,threejs,py,fastapi,java,spring,postgres&theme=light" height="28" alt="React, TypeScript, Three.js, Python, FastAPI, Java, Spring, PostgreSQL" />
     </td>
   </tr>
@@ -77,7 +77,9 @@
 
 #### **[2026.01 – ing] SSAFY 15기**
 > 개발자로서의 첫 걸음 · 사용자 흐름·서비스 정책 설계, 기능 우선순위와 개발 일정 조율
-* 🏆 1학기 성적우수상(1위) · 특화 프로젝트 우수상(2등) - 도담 팀장·PM, 백엔드, 최종 발표
+* 🏆 1학기 성적우수상(1위)
+* 🏆 자율 프로젝트 우수상(1등) - GEOMATE 팀장·PM, FE·AI
+* 🏆 특화 프로젝트 우수상(2등) - 도담 팀장·PM, 백엔드, 최종 발표
 * 🎖️ Monthly Member(이달의 우수 교육생) 3회 - 1월, 3월, 8월
 * 👥 리더를 맡은 프로젝트 3개 - 팀장: 도담·GEOMATE, 프론트엔드 리더: Ait
 
