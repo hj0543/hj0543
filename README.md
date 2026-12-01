@@ -23,18 +23,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://hj0543.github.io/projects/geomate/"><img src="./assets/projects/geomate.jpg" width="100%" alt="GEOMATE 태블릿 화면" /></a>
+      <h3><a href="https://hj0543.github.io/projects/geomate/">GEOMATE</a> 🏆</h3>
+      <sub><b>2026.10 – 11 · 팀장·PM / FE · AI · 6인</b></sub>
+      <p>도형을 직접 돌리고, 접고, 자르며 이해하도록 돕는 태블릿 기하 학습 서비스</p>
+      <img src="https://skillicons.dev/icons?i=react,ts,threejs,py,fastapi&theme=light" height="28" alt="React, TypeScript, Three.js, Python, FastAPI" />
+    </td>
+    <td width="50%" valign="top">
       <a href="https://hj0543.github.io/projects/dodam/"><img src="./assets/projects/dodam.jpg" width="100%" alt="도담 앱 화면" /></a>
       <h3><a href="https://hj0543.github.io/projects/dodam/">도담</a> 🏆</h3>
       <sub><b>2026.08 – 09 · 팀장·PM / 백엔드 · 5인</b></sub>
       <p>금융 목표 달성에 필요한 행동을 비교하고 실행하도록 돕는 개인 금융 코치</p>
       <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis&theme=light" height="28" alt="Java, Spring, MySQL, Redis" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://hj0543.github.io/projects/geomate/"><img src="./assets/projects/geomate.jpg" width="100%" alt="GEOMATE 태블릿 화면" /></a>
-      <h3><a href="https://hj0543.github.io/projects/geomate/">GEOMATE</a> 🏆</h3>
-      <sub><b>2026.10 – 11 · 팀장·PM / FE · AI · 6인</b></sub>
-      <p>도형을 직접 돌리고, 접고, 자르며 이해하도록 돕는 태블릿 기하 학습 서비스</p>
-      <img src="https://skillicons.dev/icons?i=react,ts,threejs,py,fastapi,java,spring,postgres&theme=light" height="28" alt="React, TypeScript, Three.js, Python, FastAPI, Java, Spring, PostgreSQL" />
     </td>
   </tr>
   <tr>
@@ -78,9 +78,9 @@
 #### **[2026.01 – ing] SSAFY 15기**
 > 개발자로서의 첫 걸음 · 사용자 흐름·서비스 정책 설계, 기능 우선순위와 개발 일정 조율
 * 🏆 1학기 성적우수상(1위)
-* 🏆 자율 프로젝트 우수상(1등) - GEOMATE 팀장·PM, FE·AI
-* 🏆 특화 프로젝트 우수상(2등) - 도담 팀장·PM, 백엔드, 최종 발표
-* 🎖️ Monthly Member(이달의 우수 교육생) 3회 - 1월, 3월, 8월
+* 🏆 자율 프로젝트 우수상(1등) - GEOMATE 팀장·PM, FE·AI, 최종발표(지역예선, 지역본선, 전국결선)
+* 🏆 특화 프로젝트 우수상(2등) - 도담 팀장·PM, 백엔드, 최종 발표(지역예선, 지역본선)
+* 🎖️ Best Member(우수 교육생) 3회
 * 👥 리더를 맡은 프로젝트 3개 - 팀장: 도담·GEOMATE, 프론트엔드 리더: Ait
 
 <details>
@@ -127,14 +127,7 @@
 
 <br /><br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=hj0543&show_icons=true&hide_border=true&bg_color=101D18&title_color=A8C5A0&text_color=DFE8D9&icon_color=A8C5A0">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hj0543&show_icons=true&hide_border=true&bg_color=F7F4EA&title_color=244B3A&text_color=101D18&icon_color=244B3A" alt="GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hj0543&layout=compact&hide_border=true&bg_color=101D18&title_color=A8C5A0&text_color=DFE8D9">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hj0543&layout=compact&hide_border=true&bg_color=F7F4EA&title_color=244B3A&text_color=101D18" alt="Top Languages" />
-</picture>
+
 
 </div>
 
